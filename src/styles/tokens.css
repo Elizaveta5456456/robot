@@ -1,0 +1,115 @@
+:root {
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+  --neutral-950: #0a0a0a;
+
+  --family-primary: Inter, system-ui, -apple-system, sans-serif;
+
+  --weights-thin: 100;
+  --weights-extralight: 200;
+  --weights-light: 300;
+  --weights-regular: 400;
+  --weights-medium: 500;
+  --weights-semibold: 600;
+  --weights-bold: 700;
+  --weights-extrabold: 800;
+  --weights-black: 900;
+
+  --title-title-1-fontsize: 72px;
+  --title-title-1-lineheight: 88px;
+  --title-title-1-letterspacing: -0.8px;
+  --title-title-2-fontsize: 64px;
+  --title-title-2-lineheight: 76px;
+  --title-title-2-letterspacing: -0.8px;
+  --title-title-3-fontsize: 56px;
+  --title-title-3-lineheight: 68px;
+  --title-title-3-letterspacing: -0.6px;
+
+  --heading-h1-fontsize: 56px;
+  --heading-h1-lineheight: 68px;
+  --heading-h1-letterspacing: -0.5px;
+  --heading-h2-fontsize: 48px;
+  --heading-h2-lineheight: 58px;
+  --heading-h2-letterspacing: -0.4px;
+  --heading-h3-fontsize: 40px;
+  --heading-h3-lineheight: 48px;
+  --heading-h3-letterspacing: -0.3px;
+  --heading-h4-fontsize: 32px;
+  --heading-h4-lineheight: 38px;
+  --heading-h4-letterspacing: -0.2px;
+  --heading-h5-fontsize: 24px;
+  --heading-h5-lineheight: 30px;
+  --heading-h5-letterspacing: -0.15px;
+  --heading-h6-fontsize: 20px;
+  --heading-h6-lineheight: 24px;
+  --heading-h6-letterspacing: 0;
+
+  --label-label-1-fontsize: 16px;
+  --label-label-1-lineheight: 22px;
+  --label-label-1-letterspacing: -0.18px;
+  --label-label-2-fontsize: 14px;
+  --label-label-2-lineheight: 20px;
+  --label-label-2-letterspacing: -0.16px;
+  --label-label-3-fontsize: 12px;
+  --label-label-3-lineheight: 16px;
+  --label-label-3-letterspacing: -0.12px;
+
+  --body-body-1-fontsize: 18px;
+  --body-body-1-lineheight: 28px;
+  --body-body-1-letterspacing: 0;
+  --body-body-2-fontsize: 16px;
+  --body-body-2-lineheight: 24px;
+  --body-body-2-letterspacing: 0;
+  --body-body-3-fontsize: 14px;
+  --body-body-3-lineheight: 20px;
+  --body-body-3-letterspacing: 0;
+  --body-body-4-fontsize: 12px;
+  --body-body-4-lineheight: 16px;
+  --body-body-4-letterspacing: 0;
+
+  --caption-caption-1-fontsize: 10px;
+  --caption-caption-1-lineheight: 12px;
+  --caption-caption-1-letterspacing: 0;
+  --caption-caption-2-fontsize: 9px;
+  --caption-caption-2-lineheight: 10px;
+  --caption-caption-2-letterspacing: 0;
+
+  --title-title-1-fontfamily: var(--family-primary);
+  --title-title-2-fontfamily: var(--family-primary);
+  --title-title-3-fontfamily: var(--family-primary);
+  --heading-h1-fontfamily: var(--family-primary);
+  --heading-h2-fontfamily: var(--family-primary);
+  --heading-h3-fontfamily: var(--family-primary);
+  --heading-h4-fontfamily: var(--family-primary);
+  --heading-h5-fontfamily: var(--family-primary);
+  --heading-h6-fontfamily: var(--family-primary);
+  --label-label-1-fontfamily: var(--family-primary);
+  --label-label-2-fontfamily: var(--family-primary);
+  --label-label-3-fontfamily: var(--family-primary);
+  --body-body-1-fontfamily: var(--family-primary);
+  --body-body-2-fontfamily: var(--family-primary);
+  --body-body-3-fontfamily: var(--family-primary);
+  --body-body-4-fontfamily: var(--family-primary);
+  --caption-caption-1-fontfamily: var(--family-primary);
+  --caption-caption-2-fontfamily: var(--family-primary);
+
+  --text: var(--neutral-50);
+  --text-muted: var(--neutral-400);
+  --surface: rgba(23, 23, 23, 0.92);
+  --surface-hover: var(--neutral-800);
+  --border: var(--neutral-700);
+  --accent: var(--neutral-200);
+  --green: #22c55e;
+  --yellow: #eab308;
+  --red: #ef4444;
+  --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  --icon-color: #d9d9d9;
+}

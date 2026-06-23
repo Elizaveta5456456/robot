@@ -1,0 +1,71 @@
+.heading-h5-medium {
+  font-family: var(--heading-h5-fontfamily);
+  font-size: var(--heading-h5-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--heading-h5-lineheight);
+  letter-spacing: var(--heading-h5-letterspacing);
+}
+
+.heading-h6-medium {
+  font-family: var(--heading-h6-fontfamily);
+  font-size: var(--heading-h6-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--heading-h6-lineheight);
+  letter-spacing: var(--heading-h6-letterspacing);
+}
+
+.label-label-1-medium {
+  font-family: var(--label-label-1-fontfamily);
+  font-size: var(--label-label-1-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--label-label-1-lineheight);
+  letter-spacing: var(--label-label-1-letterspacing);
+}
+
+.label-label-2-medium {
+  font-family: var(--label-label-2-fontfamily);
+  font-size: var(--label-label-2-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--label-label-2-lineheight);
+  letter-spacing: var(--label-label-2-letterspacing);
+}
+
+.label-label-3-medium {
+  font-family: var(--label-label-3-fontfamily);
+  font-size: var(--label-label-3-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--label-label-3-lineheight);
+  letter-spacing: var(--label-label-3-letterspacing);
+}
+
+.body-body-2-medium {
+  font-family: var(--body-body-2-fontfamily);
+  font-size: var(--body-body-2-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--body-body-2-lineheight);
+  letter-spacing: var(--body-body-2-letterspacing);
+}
+
+.body-body-3-medium {
+  font-family: var(--body-body-3-fontfamily);
+  font-size: var(--body-body-3-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--body-body-3-lineheight);
+  letter-spacing: var(--body-body-3-letterspacing);
+}
+
+.body-body-4-medium {
+  font-family: var(--body-body-4-fontfamily);
+  font-size: var(--body-body-4-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--body-body-4-lineheight);
+  letter-spacing: var(--body-body-4-letterspacing);
+}
+
+.caption-caption-1-medium {
+  font-family: var(--caption-caption-1-fontfamily);
+  font-size: var(--caption-caption-1-fontsize);
+  font-weight: var(--weights-medium);
+  line-height: var(--caption-caption-1-lineheight);
+  letter-spacing: var(--caption-caption-1-letterspacing);
+}
